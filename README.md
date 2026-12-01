@@ -1,2 +1,5 @@
 # EPSD-HOT
-Code implementation for the EPSD-HOT paper
+Hello everyone. This is the code implementation for the paper "EPSD-HOT: Ethereum Phishing Scam Detection by Higher-Order Topology." The core algorithm is implemented in `S_1-S_higher_order_rw - timesteamp.py`.
+Using the "Ether6" case study from the paper as an example, the corresponding dataset is `Other_with_50_targets_with_time.csv`.
+First, run `S_1-S_higher_order_rw - timesteamp.py`; this will generate data files (e.g., for the 24-hour timeframe) within the `Data` directory.
+Next, run `1Generate_dataset.py` followed by `2Model_Classifications.py` to produce the results for the various classifiers.
