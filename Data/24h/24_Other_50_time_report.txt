@@ -1,0 +1,18 @@
+Time Summary Report
+=====================
+Module 1 - Data & Matrix Preparation Time:  12.16 s
+Module 2 - Mixed Random Walks Time (Total): 0.13 s
+    S = 0.0 ¡ú 0.0341 s
+    S = 0.1 ¡ú 0.0032 s
+    S = 0.2 ¡ú 0.0000 s
+    S = 0.3 ¡ú 0.0000 s
+    S = 0.4 ¡ú 0.0072 s
+    S = 0.5 ¡ú 0.0025 s
+    S = 0.6 ¡ú 0.0025 s
+    S = 0.7 ¡ú 0.0020 s
+    S = 0.8 ¡ú 0.0020 s
+    S = 0.9 ¡ú 0.0029 s
+    S = 1.0 ¡ú 0.0767 s
+Module 3 - Centrality Computation Time:     0.20 s
+=====================
+Total Time: 12.50 s
